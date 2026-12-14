@@ -1,13 +1,11 @@
 # SHENZHEN I/0 
+## BUILD CIRCUITS. WRITE CODE. RTFM.
+![header](./header.jpg)
 
 ```
 Ojalá me hubiese metido a eléctrónica...
 ```
 
-
-## BUILD CIRCUITS. WRITE CODE. RTFM.
-
-![header](./header.jpg)
 
 ---
 
