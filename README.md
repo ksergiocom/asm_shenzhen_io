@@ -7,8 +7,6 @@ Ojalá me hubiese metido a eléctrónica...
 
 ## BUILD CIRCUITS. WRITE CODE. RTFM.
 
-![header](./header.jpg)
-
 ![asm](./asm.png)
 
 ---
@@ -41,3 +39,8 @@ Ojalá me hubiese metido a eléctrónica...
 
 ## RUBISH AUDIO THING
 ![rubish_audio_thing](./rubish_audio_thing.png)
+
+---
+
+## COOL DAD!!!
+![cooldad](./cooldad.png)
