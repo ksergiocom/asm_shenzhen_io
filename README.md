@@ -7,7 +7,7 @@ Ojalá me hubiese metido a eléctrónica...
 
 ## BUILD CIRCUITS. WRITE CODE. RTFM.
 
-![asm](./asm.png)
+![header](./header.png)
 
 ---
 
